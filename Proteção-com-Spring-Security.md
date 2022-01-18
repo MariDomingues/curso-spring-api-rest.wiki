@@ -6,3 +6,4 @@
 * Para o Spring Security gerar automaticamente um formulário de login, devemos chamar o método `and().formLogin()`, dentro do método `configure(HttpSecurity http)`, que está na classe `SecurityConfig`;
 * A lógica de autenticação, que consulta o usuário no banco de dados, deve implementar a interface `UserDetailsService`;
 * Devemos indicar ao Spring Security qual o algoritmo de hashing de senha que utilizaremos na API, chamando o método `passwordEncoder()`, dentro do método `configure(AuthenticationManagerBuilder auth)`, que está na classe `SecurityConfig`.
+* É possível restringir o acesso a determinados endpoints da aplicação, de acordo com o perfil do usuário autenticado, utilizando o método `hasRole(“NOME_DO_ROLE”)` nas configurações de segurança da aplicação.
