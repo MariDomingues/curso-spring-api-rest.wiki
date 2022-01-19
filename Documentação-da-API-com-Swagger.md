@@ -3,5 +3,5 @@
 * Para habilitar o Swagger na API, devemos adicionar a anotação `@EnableSwagger2` na classe `Application`;
 * As configurações do Swagger devem ser feitas criando-se uma classe chamada `SwaggerConfigurations` e adicionando nela a anotação `@Configuration`;
 * Para configurar quais endpoints e pacotes da API o Swagger deve gerar a documentação, devemos criar um método anotado com `@Bean`, que devolve um objeto do tipo `Docket`;
-* Para acessar a documentação da API, devemos entrar no endereço http://localhost:8080/swagger-ui.html;
+* Para acessar a documentação da API, devemos entrar no endereço http://localhost:8080/swagger-ui/index.html;
 * Para liberar acesso ao Swagger no Spring Security, devemos chamar o seguinte método `web.ignoring().antMatchers("/**.html", "/v2/api-docs", "/webjars/**", "/configuration/**", "/swagger-resources/**")`, dentro do método void `configure(WebSecurity web)`, que está na classe `SecurityConfig`.
